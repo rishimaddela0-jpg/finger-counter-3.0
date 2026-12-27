@@ -60,6 +60,5 @@ Finger_Counting_Project/
 - Interactive Systems
 
 ## Author
-Jyothsna Gurram
-
-BTech CSE - AIML
+Rishikesh 
+BTech CSE - cse
